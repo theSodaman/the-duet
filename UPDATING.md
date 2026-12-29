@@ -55,7 +55,8 @@ the show quoted no price, which grades at -110), `time` (Arizona), `result`, and
 ```
 python3 tools/site.py feed
 python3 tools/site.py check
-git add -A && git commit -m "Dec 30: episode 8, sheets, bets" && git push
+git add -A && git commit -m "Dec 30: episode 8, sheets, bets" && git push origin main main:gh-pages
 ```
 
-GitHub Pages serves the `main` branch. The live page updates a minute or two after the push.
+GitHub Pages serves the `gh-pages` branch, so every update pushes `main` to both. The live page updates a
+minute or two after the push. To serve `main` directly instead, change the branch under Settings, Pages.
