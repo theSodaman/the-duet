@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>The Duet</title>
+  <link>https://thesodaman.github.io/the-duet/</link>
+  <language>en-us</language>
+  <description>A two-host sports betting show. AI voiced. Entertainment, not betting advice.</description>
+  <itunes:author>The Duet</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>Episode 7: The Birthday Card</title>
+    <description>Monday&#x27;s results, the six Master Card bets for Tuesday, and the NBA and NHL sheets with the hosts&#x27; picks off the matchup edges.</description>
+    <pubDate>Tue, 29 Dec 2026 14:07:00 +0000</pubDate>
+    <guid isPermaLink="false">the-duet-007</guid>
+    <enclosure url="https://thesodaman.github.io/the-duet/audio/the-duet-007.mp3" length="6905207" type="audio/mpeg"/>
+    <itunes:duration>863</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+  </item>
+  <item>
+    <title>Episode 6: The Futures Show</title>
+    <description>Every NFL division, the playoff picture and projected seeds, who gets left out, the awards races, and where the futures board still has a bet.</description>
+    <pubDate>Mon, 28 Dec 2026 14:06:00 +0000</pubDate>
+    <guid isPermaLink="false">the-duet-006</guid>
+    <enclosure url="https://thesodaman.github.io/the-duet/audio/the-duet-006.mp3" length="8620697" type="audio/mpeg"/>
+    <itunes:duration>1078</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+  </item>
+  <item>
+    <title>Episode 5: The Sheets</title>
+    <description>The NBA and NHL daily sheets, game by game, with the hosts&#x27; best bets and leans built from the matchup edges.</description>
+    <pubDate>Mon, 28 Dec 2026 14:05:00 +0000</pubDate>
+    <guid isPermaLink="false">the-duet-005</guid>
+    <enclosure url="https://thesodaman.github.io/the-duet/audio/the-duet-005.mp3" length="7219273" type="audio/mpeg"/>
+    <itunes:duration>902</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+  </item>
+  <item>
+    <title>Episode 4: The Monday Card</title>
+    <description>The Master Card bets for Monday, the NBA and NHL slates, the ranked college basketball games, and an audit of the Duet CLV ledger.</description>
+    <pubDate>Mon, 28 Dec 2026 14:04:00 +0000</pubDate>
+    <guid isPermaLink="false">the-duet-004</guid>
+    <enclosure url="https://thesodaman.github.io/the-duet/audio/the-duet-004.mp3" length="7992316" type="audio/mpeg"/>
+    <itunes:duration>999</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+  </item>
+  <item>
+    <title>Episode 3: The Audit</title>
+    <description>A full audit of the Sunday show against the final scores, the stand-out stats and close games, the playoff races, award odds and a first look at Week 17.</description>
+    <pubDate>Sun, 27 Dec 2026 14:03:00 +0000</pubDate>
+    <guid isPermaLink="false">the-duet-003</guid>
+    <enclosure url="https://thesodaman.github.io/the-duet/audio/the-duet-003.mp3" length="7248545" type="audio/mpeg"/>
+    <itunes:duration>906</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+  </item>
+  <item>
+    <title>Episode 2: The Sunday Sheets</title>
+    <description>NFL Week 16 Sunday, broken down from the formula sheets: the sim, injuries, rest, prop angles, and the hosts&#x27; best bets and trials.</description>
+    <pubDate>Sun, 27 Dec 2026 14:02:00 +0000</pubDate>
+    <guid isPermaLink="false">the-duet-002</guid>
+    <enclosure url="https://thesodaman.github.io/the-duet/audio/the-duet-002.mp3" length="6831827" type="audio/mpeg"/>
+    <itunes:duration>854</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+  </item>
+  <item>
+    <title>Episode 1: Oh and Three</title>
+    <description>The first show. What the Master Card and Duet CLV are generating, the edges and subset records behind them, how to handicap a card, plus bad beats and best bets.</description>
+    <pubDate>Sat, 26 Dec 2026 14:01:00 +0000</pubDate>
+    <guid isPermaLink="false">the-duet-001</guid>
+    <enclosure url="https://thesodaman.github.io/the-duet/audio/the-duet-001.mp3" length="8652462" type="audio/mpeg"/>
+    <itunes:duration>1081</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+  </item>
+</channel>
+</rss>

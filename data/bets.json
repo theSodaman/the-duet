@@ -1,0 +1,34 @@
+{
+  "updated": "December 29 at 10:25 AM Arizona time",
+  "tracking": {
+    "mastercard": {"since": "2026-12-28", "note": "Every play on the Master Card's morning card, at the book and price on the card."},
+    "podcast": {"since": "2026-12-27", "note": "The hosts' best bets from the show. A pick with no price quoted is graded at -110."}
+  },
+  "bets": [
+    {"date": "2026-12-27", "source": "podcast", "episode": 2, "sport": "NFL", "game": "49ers at Chiefs", "bet": "Chiefs +3", "book": "DraftKings", "price": -115, "result": "W", "final": "Chiefs 20, 49ers 9"},
+    {"date": "2026-12-27", "source": "podcast", "episode": 2, "sport": "NFL", "game": "49ers at Chiefs", "bet": "Under 47.5", "book": "FanDuel", "price": -116, "result": "W", "final": "29 points"},
+    {"date": "2026-12-27", "source": "podcast", "episode": 2, "sport": "NFL", "game": "Chargers at Dolphins", "bet": "Dolphins +4.5", "book": "Hard Rock", "price": -110, "result": "W", "final": "Chargers 22, Dolphins 20"},
+    {"date": "2026-12-27", "source": "podcast", "episode": 2, "sport": "NFL", "game": "Jaguars at Cowboys", "bet": "Under 55.5", "book": "FanDuel", "price": -120, "result": "W", "final": "Jaguars 30, Cowboys 24"},
+
+    {"date": "2026-12-28", "source": "mastercard", "tier": "A", "project": "NBA Injury Edge", "sport": "NBA", "game": "Pelicans at Raptors", "time": "5:30 PM", "bet": "Pelicans +4.5", "book": "FanDuel", "price": -106, "result": "L", "final": "Raptors 108, Pelicans 95"},
+    {"date": "2026-12-28", "source": "mastercard", "tier": "A", "project": "CBB Daily Card", "sport": "College basketball", "game": "West Florida at Tarleton State", "time": "6:00 PM", "bet": "Under 143.5", "book": "Hard Rock", "price": -115, "result": "L", "final": "Went over. The bet beat the closing total by 5 points and still lost."},
+    {"date": "2026-12-28", "source": "mastercard", "tier": "A", "project": "NBA Best Bets", "sport": "NBA", "game": "Cavaliers at Celtics", "time": "6:00 PM", "bet": "Sam Merrill over 13.5 points + rebounds + assists", "book": "bet365", "price": -120, "result": "W", "final": "He finished with 24"},
+    {"date": "2026-12-28", "source": "mastercard", "tier": "S", "project": "Daily Best Bet", "sport": "NBA", "game": "Timberwolves at Nuggets", "time": "8:30 PM", "bet": "Under 232.5", "book": "DraftKings", "price": -114, "result": "W", "final": "Timberwolves 113, Nuggets 101"},
+
+    {"date": "2026-12-28", "source": "podcast", "episode": 5, "sport": "NBA", "game": "Cavaliers at Celtics", "time": "6:00 PM", "bet": "Celtics -10.5", "price": null, "result": "W", "final": "Celtics 134, Cavaliers 120"},
+    {"date": "2026-12-28", "source": "podcast", "episode": 5, "sport": "NBA", "game": "Timberwolves at Nuggets", "time": "8:30 PM", "bet": "Timberwolves +5.5", "price": null, "result": "No action", "condition": "Pass if Kuminga is ruled out", "final": "Timberwolves won 113-101, but Kuminga did not play, so the pick was a pass"},
+    {"date": "2026-12-28", "source": "podcast", "episode": 5, "sport": "NHL", "game": "Predators at Panthers", "time": "5:00 PM", "bet": "Predators moneyline", "price": 145, "result": "L", "final": "Panthers 3, Predators 2"},
+    {"date": "2026-12-28", "source": "podcast", "episode": 6, "sport": "NFL", "game": "Super Bowl 61", "bet": "Bills to win the Super Bowl", "book": "DraftKings", "price": 400, "result": "Pending", "future": true, "settles": "2027-02-14"},
+    {"date": "2026-12-28", "source": "podcast", "episode": 6, "sport": "NFL", "game": "Defensive Player of the Year", "bet": "Jeffery Simmons to win Defensive Player of the Year", "price": 270, "result": "Pending", "future": true, "settles": "2027-02-13", "condition": "Only at +250 or better"},
+
+    {"date": "2026-12-29", "source": "mastercard", "tier": "S", "project": "CBB Daily Card", "sport": "College basketball", "game": "Northern Iowa at Belmont", "time": "5:00 PM", "bet": "Northern Iowa +6.5", "book": "BetMGM", "price": -110, "result": "Pending", "note": "Both projections make Belmont about a 6-point favorite. Good to +6.5 at -115."},
+    {"date": "2026-12-29", "source": "mastercard", "tier": "A", "project": "CBB Daily Card", "sport": "College basketball", "game": "Marist at Mount St. Mary's", "time": "5:00 PM", "bet": "Over 125.5", "book": "BetMGM", "price": -110, "result": "Pending", "note": "The rebuilt total sits 4.4 points over the posted number. Good to 126.5."},
+    {"date": "2026-12-29", "source": "mastercard", "tier": "S", "project": "Daily Best Bet", "sport": "NHL", "game": "Stars at Senators", "time": "5:00 PM", "bet": "Under 5.5 goals", "book": "bet365", "price": -125, "result": "Pending", "note": "Good to -135 at 5.5. Goalies were not confirmed when the card was set."},
+    {"date": "2026-12-29", "source": "mastercard", "tier": "A", "project": "NBA Best Bets", "sport": "NBA", "game": "Heat at Mavericks", "time": "6:00 PM", "bet": "Davion Mitchell under 8.5 assists", "book": "bet365", "price": -112, "result": "Pending", "note": "Only bet365 hangs 8.5; the other books are at 7.5. Good to -130."},
+    {"date": "2026-12-29", "source": "mastercard", "tier": "S", "project": "Daily Best Bet", "sport": "NBA", "game": "Spurs at Grizzlies", "time": "6:00 PM", "bet": "Under 217.5", "book": "FanDuel", "price": -110, "result": "Pending", "note": "Wembanyama is questionable with an ankle."},
+    {"date": "2026-12-29", "source": "mastercard", "tier": "S", "project": "CBB Daily Card", "sport": "College basketball", "game": "Pepperdine at Loyola Marymount", "time": "8:00 PM", "bet": "Loyola Marymount +2.5", "book": "DraftKings", "price": -112, "result": "Pending", "note": "Both projections have Loyola Marymount winning outright. Good to +1.5."},
+
+    {"date": "2026-12-29", "source": "podcast", "episode": 7, "sport": "NBA", "game": "Heat at Mavericks", "time": "6:00 PM", "bet": "Mavericks +1.5", "price": null, "result": "Pending"},
+    {"date": "2026-12-29", "source": "podcast", "episode": 7, "sport": "NBA", "game": "76ers at Kings", "time": "8:00 PM", "bet": "Kings +8.5", "price": null, "result": "Pending"}
+  ]
+}
