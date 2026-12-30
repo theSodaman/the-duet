@@ -8,6 +8,15 @@
   <itunes:author>The Duet</itunes:author>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Episode 8: Two Seconds Left</title>
+    <description>Last night&#x27;s best bets and Master Card plays graded, today&#x27;s five Master Card plays, and all eleven NBA and NHL games broken down off the sheets, with the hosts&#x27; two best bets.</description>
+    <pubDate>Wed, 30 Dec 2026 14:08:00 +0000</pubDate>
+    <guid isPermaLink="false">the-duet-008</guid>
+    <enclosure url="https://thesodaman.github.io/the-duet/audio/the-duet-008.mp3" length="6097706" type="audio/mpeg"/>
+    <itunes:duration>762</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+  </item>
+  <item>
     <title>Episode 7: The Birthday Card</title>
     <description>Monday&#x27;s results, the six Master Card bets for Tuesday, and the NBA and NHL sheets with the hosts&#x27; picks off the matchup edges.</description>
     <pubDate>Tue, 29 Dec 2026 14:07:00 +0000</pubDate>
