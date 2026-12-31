@@ -207,3 +207,15 @@ table.data td.txt { text-align: left; white-space: normal; min-width: 120px; }
   table.data th:first-child, table.data td:first-child { max-width: 320px; }
 }
 @media print { .tabs, .skip { display: none; } body { background: #fff; padding: 0; } }
+
+/* ---------- simulation (paper numbers, kept apart from the sheet and from tracked bets) ---------- */
+.paper { font: 600 13px/1 var(--body); color: var(--ink-soft); border: 1px solid var(--rule); padding: 3px 7px; white-space: nowrap; vertical-align: middle; background: var(--sheet); }
+.sim { margin: 16px -14px 0; padding: 12px 14px 14px; background: var(--paper); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.sim > .paper { display: inline-block; margin: 0; }
+.sim .block:first-of-type h4 { margin-top: 10px; }
+.sim table.data thead th, .sim table.data thead th:first-child { background: var(--sheet); }
+.sim table.data { font-size: 13.5px; }
+.sim table.data th, .sim table.data td { padding: 7px 5px; }
+.sim table.data th:first-child, .sim table.data td:first-child { padding-left: 10px; white-space: normal; min-width: 76px; }
+.sim table.data td.txt { min-width: 0; white-space: nowrap; }
+.game .when.simline { color: var(--ink); }

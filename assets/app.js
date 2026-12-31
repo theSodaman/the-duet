@@ -110,7 +110,7 @@
     var body = block.rows.map(function (r) {
       return "<tr>" + r.map(function (v, i) {
         if (i === 0) { return '<th scope="row">' + esc(v) + "</th>"; }
-        var txt = cols[i] === "Status" || cols[i] === "Team";
+        var txt = cols[i] === "Status" || cols[i] === "Team" || cols[i] === "Result";
         return "<td" + (txt ? ' class="txt"' : "") + ">" + esc(v) + "</td>";
       }).join("") + "</tr>";
     }).join("");
@@ -231,8 +231,12 @@
     var day = days.filter(function (d) { return d.date === date; })[0] || days[0];
     var lg = day.leagues.filter(function (x) { return x.league === league; })[0] || day.leagues[0];
     var key = day.date + "/" + lg.league;
-    var ready = store.sheets[key] ? Promise.resolve(store.sheets[key])
-      : getJSON("data/sheets/" + key + ".json").then(function (d) { store.sheets[key] = d; return d; });
+    // the simulation file is optional: a day or league without one simply shows the sheet
+    var simReady = fetch("data/sim/" + key + ".json", { cache: "no-cache" })
+      .then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+    var ready = (store.sheets[key] ? Promise.resolve(store.sheets[key])
+      : getJSON("data/sheets/" + key + ".json").then(function (d) { store.sheets[key] = d; return d; }))
+      .then(function (d) { return simReady.then(function (sim) { d.sim = sim; return d; }); });
     set("<h1>Sheets</h1><p class=\"loading\">Loading the " + esc(lg.name) + " sheet.</p>");
     ready.then(function (data) {
       var big = data.edges.filter(function (e) { return e.level === "big"; });
@@ -254,6 +258,12 @@
       h += "<h2>Biggest edges</h2>" + '<p class="sub">' + esc(data.edgeNote) + "</p>" +
         '<ul class="edges">' + top.map(function (e) { return edgeItem(e, day.date, lg.league); }).join("") + "</ul>";
 
+      var sim = data.sim;
+      if (sim) {
+        h += "<h2>" + esc(sim.title) + ' <span class="paper">' + esc(sim.status) + "</span></h2>" +
+          '<p class="sub">' + esc(sim.method) + (sim.summary ? " " + esc(sim.summary) : "") +
+          " Each game below has its numbers.</p>";
+      }
       h += "<h2>All " + data.games.length + " games</h2>" +
         '<p class="sub">Open a game for every table on its sheet. Edges are marked in yellow.</p>';
       data.games.forEach(function (g) {
@@ -263,12 +273,18 @@
         h += '<details class="game" id="g-' + esc(g.id) + '"' + (g.id === gameId ? " open" : "") + ">" +
           "<summary><span class=\"teams\">" + esc(g.away + " at " + g.home) + "</span>" +
           '<span class="when">' + esc([g.time, g.line].filter(Boolean).join(". ")) + "</span>" +
+          (sim && sim.games[g.id] && sim.games[g.id].line ? '<span class="when simline">' + esc(sim.games[g.id].line) + "</span>" : "") +
           (bigs.length ? '<span class="chips">' + bigs.map(function (e) {
             return '<span class="mark big">' + esc(e.area + ": " + e.label + " " + signed(e.value)) + "</span>";
           }).join("") + "</span>" : "") + "</summary>" +
           '<div class="game-body">' +
           (g.facts.length ? '<ul class="facts">' + g.facts.map(function (x) { return "<li>" + esc(x) + "</li>"; })
             .join("") + "</ul>" : "") +
+          (sim && sim.games[g.id] ? '<div class="sim"><p class="paper">' + esc(sim.status) + "</p>" +
+            sim.games[g.id].blocks.map(function (b) {
+              return '<div class="block"><h4>' + esc(b.title) + "</h4>" + table(b) +
+                (b.note ? '<p class="note">' + esc(b.note) + "</p>" : "") + "</div>";
+            }).join("") + "</div>" : "") +
           (marked.length ? '<div class="block"><h4>Edges in this game</h4><ul class="edges">' +
             marked.map(function (e) { return edgeItem(e, day.date, lg.league, true); }).join("") + "</ul></div>" : "") +
           g.blocks.map(function (b) {

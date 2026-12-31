@@ -60,3 +60,13 @@ git add -A && git commit -m "Dec 30: episode 8, sheets, bets" && git push origin
 
 GitHub Pages serves the `gh-pages` branch, so every update pushes `main` to both. The live page updates a
 minute or two after the push. To serve `main` directly instead, change the branch under Settings, Pages.
+
+## Simulation numbers (NBA, on paper)
+
+The sim engine lives outside this repository (in the working session, `/home/claude/work/sim`, see its README).
+After the day's sheets are built here, run the engine on `data/sheets/<date>/nba.json` and export:
+
+    python3 export_site.py runs/sim_<date>.json --graded runs/graded.json --site <this repository>
+
+It writes `data/sim/<date>/nba.json`. The sheets page shows a "Simulation" block inside each NBA game when that file
+exists, and nothing when it does not. Sim flags are paper only: never add them to `data/bets.json`.
