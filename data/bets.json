@@ -1,5 +1,5 @@
 {
-  "updated": "December 31 at 8:05 AM Arizona time",
+  "updated": "January 1 at 8:15 AM Arizona time",
   "tracking": {
     "mastercard": {"since": "2026-12-28", "note": "Every play on the Master Card's morning card, at the book and price on the card."},
     "podcast": {"since": "2026-12-27", "note": "The hosts' best bets from the show. A pick with no price quoted is graded at -110."}
@@ -33,10 +33,12 @@
     {"date": "2026-12-30", "source": "mastercard", "tier": "A", "project": "NBA Best Bets", "sport": "NBA", "game": "76ers at Suns", "time": "7:00 PM", "bet": "Jordan Goodwin over 7.5 points", "book": "bet365", "price": -112, "result": "L", "note": "bet365 is at 7.5 where most books hang 8.5. Good to -129.", "final": "He scored 3. The line closed at 8.5"},
     {"date": "2026-12-30", "source": "podcast", "episode": 8, "sport": "NBA", "game": "Knicks at Jazz", "time": "7:00 PM", "bet": "Jazz +5.5", "price": null, "result": "W", "final": "Knicks 115, Jazz 111"},
     {"date": "2026-12-30", "source": "podcast", "episode": 8, "sport": "NHL", "game": "Kraken at Canucks", "time": "7:30 PM", "bet": "Kraken moneyline", "price": -112, "result": "L", "final": "Canucks 3, Kraken 1"},
-    {"date": "2026-12-31", "source": "mastercard", "tier": "A", "project": "CBB Daily Card", "sport": "College basketball", "game": "North Florida at Abilene Christian", "time": "2:00 PM", "bet": "Under 163.5", "book": "BetMGM", "price": -115, "result": "Pending", "note": "The rebuilt total sits 3.1 points under the number, and most books have already dropped to 162.5. Only BetMGM still has 163.5."},
-    {"date": "2026-12-31", "source": "mastercard", "tier": "A", "project": "NBA Best Bets", "sport": "NBA", "game": "Nets at Kings", "time": "4:00 PM", "bet": "Jordan Poole over 7.5 points", "book": "bet365", "price": -110, "result": "Pending", "note": "bet365 is at 7.5 where the other books hang 8.5. The risk is minutes: under 10 in three of his last five games."},
-    {"date": "2026-12-31", "source": "mastercard", "tier": "A", "project": "NBA Best Bets", "sport": "NBA", "game": "Heat at Thunder", "time": "6:00 PM", "bet": "Kenrich Williams over 8.5 points", "book": "bet365", "price": -112, "result": "Pending", "note": "bet365 is a point under the 9.5 everywhere else, and he starts with Oklahoma City's frontcourt thin."},
-    {"date": "2026-12-31", "source": "podcast", "episode": 9, "sport": "NBA", "game": "Nuggets at Timberwolves", "time": "2:00 PM", "bet": "Timberwolves +2.5", "price": -118, "result": "Pending"},
-    {"date": "2026-12-31", "source": "podcast", "episode": 9, "sport": "NHL", "game": "Avalanche at Mammoth", "time": "4:00 PM", "bet": "Avalanche moneyline", "price": -130, "result": "Pending"}
+    {"date": "2026-12-31", "source": "mastercard", "tier": "A", "project": "CBB Daily Card", "sport": "College basketball", "game": "North Florida at Abilene Christian", "time": "2:00 PM", "bet": "Under 163.5", "book": "BetMGM", "price": -115, "result": "W", "note": "The rebuilt total sits 3.1 points under the number, and most books have already dropped to 162.5. Only BetMGM still has 163.5.", "final": "Went under (Master Card grade)"},
+    {"date": "2026-12-31", "source": "mastercard", "tier": "A", "project": "NBA Best Bets", "sport": "NBA", "game": "Nets at Kings", "time": "4:00 PM", "bet": "Jordan Poole over 7.5 points", "book": "bet365", "price": -110, "result": "W", "note": "bet365 is at 7.5 where the other books hang 8.5. The risk is minutes: under 10 in three of his last five games.", "final": "8 points"},
+    {"date": "2026-12-31", "source": "mastercard", "tier": "A", "project": "NBA Best Bets", "sport": "NBA", "game": "Heat at Thunder", "time": "6:00 PM", "bet": "Kenrich Williams over 8.5 points", "book": "bet365", "price": -112, "result": "W", "note": "bet365 is a point under the 9.5 everywhere else, and he starts with Oklahoma City's frontcourt thin.", "final": "Went over (Master Card grade)"},
+    {"date": "2026-12-31", "source": "podcast", "episode": 9, "sport": "NBA", "game": "Nuggets at Timberwolves", "time": "2:00 PM", "bet": "Timberwolves +2.5", "price": -118, "result": "L", "final": "Nuggets 123, Timberwolves 114"},
+    {"date": "2026-12-31", "source": "podcast", "episode": 9, "sport": "NHL", "game": "Avalanche at Mammoth", "time": "4:00 PM", "bet": "Avalanche moneyline", "price": -130, "result": "L", "final": "Mammoth 2, Avalanche 1"},
+    {"date": "2027-01-01", "source": "podcast", "episode": 10, "sport": "College football", "game": "Iowa vs Notre Dame (Cotton Bowl)", "time": "10:00 AM", "bet": "Iowa +10.5", "book": "DraftKings", "price": -115, "result": "Pending", "condition": "Good down to +10."},
+    {"date": "2027-01-01", "source": "podcast", "episode": 10, "sport": "NHL", "game": "Bruins at Blackhawks", "time": "1:00 PM", "bet": "Patrick Kane under 2.5 shots on goal", "book": "BetMGM", "price": -140, "result": "Pending", "condition": "No bet if he does not play."}
   ]
 }

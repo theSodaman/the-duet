@@ -8,6 +8,15 @@
   <itunes:author>The Duet</itunes:author>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Episode 10: The New Year&#x27;s Day Show</title>
+    <description>Last night graded, what the new football simulation is good at, a Cotton Bowl preview of Iowa and Notre Dame, the Master Card&#x27;s paper plays, and eleven basketball and hockey games off the sheets and the sims.</description>
+    <pubDate>Fri, 01 Jan 2027 14:10:00 +0000</pubDate>
+    <guid isPermaLink="false">the-duet-010</guid>
+    <enclosure url="https://thesodaman.github.io/the-duet/audio/the-duet-010.mp3" length="6374622" type="audio/mpeg"/>
+    <itunes:duration>797</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+  </item>
+  <item>
     <title>Episode 9: The New Year&#x27;s Eve Card</title>
     <description>Last night graded, today&#x27;s three Master Card plays, the new NBA simulation and what testing it showed, nine NBA and eight NHL games off the sheets, and Thursday night football.</description>
     <pubDate>Thu, 31 Dec 2026 14:09:00 +0000</pubDate>
