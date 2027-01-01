@@ -38,7 +38,7 @@
     {"date": "2026-12-31", "source": "mastercard", "tier": "A", "project": "NBA Best Bets", "sport": "NBA", "game": "Heat at Thunder", "time": "6:00 PM", "bet": "Kenrich Williams over 8.5 points", "book": "bet365", "price": -112, "result": "W", "note": "bet365 is a point under the 9.5 everywhere else, and he starts with Oklahoma City's frontcourt thin.", "final": "Went over (Master Card grade)"},
     {"date": "2026-12-31", "source": "podcast", "episode": 9, "sport": "NBA", "game": "Nuggets at Timberwolves", "time": "2:00 PM", "bet": "Timberwolves +2.5", "price": -118, "result": "L", "final": "Nuggets 123, Timberwolves 114"},
     {"date": "2026-12-31", "source": "podcast", "episode": 9, "sport": "NHL", "game": "Avalanche at Mammoth", "time": "4:00 PM", "bet": "Avalanche moneyline", "price": -130, "result": "L", "final": "Mammoth 2, Avalanche 1"},
-    {"date": "2027-01-01", "source": "podcast", "episode": 10, "sport": "College football", "game": "Iowa vs Notre Dame (Cotton Bowl)", "time": "10:00 AM", "bet": "Iowa +10.5", "book": "DraftKings", "price": -115, "result": "Pending", "condition": "Good down to +10."},
-    {"date": "2027-01-01", "source": "podcast", "episode": 10, "sport": "NHL", "game": "Bruins at Blackhawks", "time": "1:00 PM", "bet": "Patrick Kane under 2.5 shots on goal", "book": "BetMGM", "price": -140, "result": "Pending", "condition": "No bet if he does not play."}
+    {"date": "2027-01-01", "source": "podcast", "episode": 10, "sport": "College football", "game": "Iowa vs Notre Dame (Cotton Bowl)", "time": "10:00 AM", "bet": "Iowa +10.5", "book": "DraftKings", "price": -115, "result": "Pending", "condition": "Good down to +10"},
+    {"date": "2027-01-01", "source": "podcast", "episode": 10, "sport": "NHL", "game": "Bruins at Blackhawks", "time": "1:00 PM", "bet": "Patrick Kane under 2.5 shots on goal", "book": "BetMGM", "price": -140, "result": "Pending", "condition": "No bet if he does not play"}
   ]
 }
