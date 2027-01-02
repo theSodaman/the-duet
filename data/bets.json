@@ -1,8 +1,14 @@
 {
-  "updated": "January 1 at 8:15 AM Arizona time",
+  "updated": "January 2 at 8:50 AM Arizona time",
   "tracking": {
-    "mastercard": {"since": "2026-12-28", "note": "Every play on the Master Card's morning card, at the book and price on the card."},
-    "podcast": {"since": "2026-12-27", "note": "The hosts' best bets from the show. A pick with no price quoted is graded at -110."}
+    "mastercard": {
+      "since": "2026-12-28",
+      "note": "Every play on the Master Card's morning card, at the book and price on the card."
+    },
+    "podcast": {
+      "since": "2026-12-27",
+      "note": "The hosts' best bets from the show. A pick with no price quoted is graded at -110."
+    }
   },
   "bets": [
     {"date": "2026-12-27", "source": "podcast", "episode": 2, "sport": "NFL", "game": "49ers at Chiefs", "bet": "Chiefs +3", "book": "DraftKings", "price": -115, "result": "W", "final": "Chiefs 20, 49ers 9"},
@@ -38,7 +44,13 @@
     {"date": "2026-12-31", "source": "mastercard", "tier": "A", "project": "NBA Best Bets", "sport": "NBA", "game": "Heat at Thunder", "time": "6:00 PM", "bet": "Kenrich Williams over 8.5 points", "book": "bet365", "price": -112, "result": "W", "note": "bet365 is a point under the 9.5 everywhere else, and he starts with Oklahoma City's frontcourt thin.", "final": "Went over (Master Card grade)"},
     {"date": "2026-12-31", "source": "podcast", "episode": 9, "sport": "NBA", "game": "Nuggets at Timberwolves", "time": "2:00 PM", "bet": "Timberwolves +2.5", "price": -118, "result": "L", "final": "Nuggets 123, Timberwolves 114"},
     {"date": "2026-12-31", "source": "podcast", "episode": 9, "sport": "NHL", "game": "Avalanche at Mammoth", "time": "4:00 PM", "bet": "Avalanche moneyline", "price": -130, "result": "L", "final": "Mammoth 2, Avalanche 1"},
-    {"date": "2027-01-01", "source": "podcast", "episode": 10, "sport": "College football", "game": "Iowa vs Notre Dame (Cotton Bowl)", "time": "10:00 AM", "bet": "Iowa +10.5", "book": "DraftKings", "price": -115, "result": "Pending", "condition": "Good down to +10"},
-    {"date": "2027-01-01", "source": "podcast", "episode": 10, "sport": "NHL", "game": "Bruins at Blackhawks", "time": "1:00 PM", "bet": "Patrick Kane under 2.5 shots on goal", "book": "BetMGM", "price": -140, "result": "Pending", "condition": "No bet if he does not play"}
+    {"date": "2027-01-01", "source": "podcast", "episode": 10, "sport": "College football", "game": "Iowa vs Notre Dame (Cotton Bowl)", "time": "10:00 AM", "bet": "Iowa +10.5", "book": "DraftKings", "price": -115, "result": "L", "condition": "Good down to +10", "final": "Notre Dame 34, Iowa 21"},
+    {"date": "2027-01-01", "source": "podcast", "episode": 10, "sport": "NHL", "game": "Bruins at Blackhawks", "time": "1:00 PM", "bet": "Patrick Kane under 2.5 shots on goal", "book": "BetMGM", "price": -140, "result": "L", "condition": "No bet if he does not play", "final": "4 shots, 1 goal. Blackhawks 3, Bruins 2"},
+    {"date": "2027-01-02", "source": "mastercard", "tier": "A", "project": "CBB Daily Card", "sport": "College basketball", "game": "Le Moyne at LIU", "time": "11:00 AM", "bet": "Over 139.5", "book": "BetMGM", "price": -105, "result": "Pending", "condition": "Good to 140.5, -115 or better", "note": "The card's own total lands almost six points higher. The risk is a slow game."},
+    {"date": "2027-01-02", "source": "mastercard", "tier": "T1", "project": "NFL Props Card", "sport": "NFL", "game": "Commanders at Jaguars", "time": "2:30 PM", "bet": "Bhayshul Tuten under 13.5 rush attempts", "book": "FanDuel", "price": -108, "result": "Pending", "note": "The football sim has him just under 12 carries."},
+    {"date": "2027-01-02", "source": "mastercard", "tier": "A", "project": "NBA Best Bets", "sport": "NBA", "game": "Heat at Pelicans", "time": "5:00 PM", "bet": "Bam Adebayo under 9.5 rebounds", "book": "bet365", "price": -120, "result": "Pending", "condition": "Good to -130", "note": "The other books are at 8.5. The risk: our basketball sim is on the other side, and the line can move to 8.5."},
+    {"date": "2027-01-02", "source": "mastercard", "tier": "S", "project": "CBB Daily Card", "sport": "College basketball", "game": "Jacksonville at Abilene Christian", "time": "5:00 PM", "bet": "Jacksonville +5.5", "book": "DraftKings", "price": -108, "result": "Pending", "condition": "Good to pick'em, -115 or better", "note": "Jacksonville has played a much tougher schedule. The risk: the line opened at +2.5 and has moved against it."},
+    {"date": "2027-01-02", "source": "podcast", "episode": 12, "sport": "NFL", "game": "Commanders at Jaguars", "time": "2:30 PM", "bet": "Jakobi Meyers over 3.5 catches", "book": "Caesars", "price": -141, "result": "Pending", "condition": "Good to -150", "note": "Washington allows almost 13 catches a game to receivers, sixth most, and the sim has him at five."},
+    {"date": "2027-01-02", "source": "podcast", "episode": 12, "sport": "NFL", "game": "Chiefs at Chargers", "time": "6:00 PM", "bet": "Ladd McConkey under 4.5 catches", "book": "bet365", "price": 105, "result": "Pending", "condition": "Good to even money", "note": "Kansas City allows the second-fewest catches to receivers, and the sim has him under four."}
   ]
 }

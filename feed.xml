@@ -8,6 +8,24 @@
   <itunes:author>The Duet</itunes:author>
   <itunes:explicit>false</itunes:explicit>
   <item>
+    <title>Episode 12: The Board Decides</title>
+    <description>Saturday&#x27;s Master Card, the Rose Bowl, the NBA and NHL slates, the week&#x27;s biggest NFL line moves and the games that matter Sunday, plus best bets picked the new way: the sheet, the sim and the price all have to agree.</description>
+    <pubDate>Sat, 02 Jan 2027 14:12:00 +0000</pubDate>
+    <guid isPermaLink="false">the-duet-012</guid>
+    <enclosure url="https://thesodaman.github.io/the-duet/audio/the-duet-012.mp3" length="7590266" type="audio/mpeg"/>
+    <itunes:duration>949</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+  </item>
+  <item>
+    <title>Episode 11: Oh and Four</title>
+    <description>New Year&#x27;s night recap: both playoff games, every pick from the morning show, the NBA and hockey games that mattered, then the NBA, NHL and NFL standings and the college basketball rankings.</description>
+    <pubDate>Fri, 01 Jan 2027 14:11:00 +0000</pubDate>
+    <guid isPermaLink="false">the-duet-011</guid>
+    <enclosure url="https://thesodaman.github.io/the-duet/audio/the-duet-011.mp3" length="7297661" type="audio/mpeg"/>
+    <itunes:duration>912</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+  </item>
+  <item>
     <title>Episode 10: The New Year&#x27;s Day Show</title>
     <description>Last night graded, what the new football simulation is good at, a Cotton Bowl preview of Iowa and Notre Dame, the Master Card&#x27;s paper plays, and eleven basketball and hockey games off the sheets and the sims.</description>
     <pubDate>Fri, 01 Jan 2027 14:10:00 +0000</pubDate>
